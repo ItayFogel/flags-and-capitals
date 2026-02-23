@@ -1,0 +1,20 @@
+// קבוצות מדינות מבלבלות - ישמשו כמסיחים זה לזה בשאלות
+export const CONFUSION_GROUPS: Record<string, string[]> = {
+  'central-asia-stan': ['kz', 'uz', 'tm', 'az', 'tj', 'kg'],
+  'south-america-andean': ['pe', 'bo', 'cl', 'ec', 'co', 'gt'],
+  'nordic': ['se', 'no', 'dk', 'fi', 'is'],
+  'west-africa': ['gh', 'ci', 'sn', 'gn', 'ml', 'bf', 'tg', 'bj'],
+  'east-africa': ['ke', 'tz', 'ug', 'rw', 'bi', 'mz', 'et'],
+  'southeast-asia': ['th', 'vn', 'kh', 'la', 'mm', 'my', 'ph'],
+  'balkan': ['rs', 'hr', 'ba', 'mk', 'me', 'si', 'al', 'bg', 'ro'],
+  'caribbean': ['jm', 'tt', 'bb', 'lc', 'vc', 'gd', 'dm', 'ag', 'kn'],
+  'pacific-islands': ['fj', 'pg', 'sb', 'vu', 'ws', 'to', 'ki', 'fm', 'mh'],
+  'horn-of-africa': ['so', 'dj', 'er', 'et'],
+  'central-america': ['gt', 'hn', 'sv', 'ni', 'cr', 'pa', 'bz'],
+  'gulf-states': ['sa', 'ae', 'kw', 'bh', 'qa', 'om'],
+  'great-lakes-africa': ['rw', 'bi', 'ug', 'cd'],
+  'caucasus': ['am', 'az', 'ge'],
+  'iberian': ['es', 'pt'],
+  'benelux': ['nl', 'be', 'lu'],
+  'baltic': ['ee', 'lv', 'lt'],
+};

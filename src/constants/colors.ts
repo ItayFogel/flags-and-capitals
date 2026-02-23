@@ -1,0 +1,40 @@
+export const Colors = {
+  primary:      '#4A90E2',
+  primaryDark:  '#2171C7',
+  primaryLight: '#EBF3FF',
+
+  game1: { bg: '#FFF3E0', accent: '#FF9800', text: '#E65100', card: '#FF9800' },
+  game2: { bg: '#E8F5E9', accent: '#4CAF50', text: '#1B5E20', card: '#4CAF50' },
+  game3: { bg: '#F3E5F5', accent: '#9C27B0', text: '#4A148C', card: '#9C27B0' },
+  game4: { bg: '#FFF8E1', accent: '#FFC107', text: '#F57F17', card: '#FFC107' },
+  game5: { bg: '#E3F2FD', accent: '#2196F3', text: '#0D47A1', card: '#2196F3' },
+
+  correct:      '#4CAF50',
+  correctLight: '#E8F5E9',
+  wrong:        '#F44336',
+  wrongLight:   '#FFEBEE',
+
+  white:   '#FFFFFF',
+  gray50:  '#FAFAFA',
+  gray100: '#F5F5F5',
+  gray200: '#EEEEEE',
+  gray300: '#E0E0E0',
+  gray400: '#BDBDBD',
+  gray600: '#757575',
+  gray700: '#616161',
+  gray800: '#424242',
+  gray900: '#212121',
+  black:   '#000000',
+
+  trophyBronze: '#CD7F32',
+  trophySilver: '#9E9E9E',
+  trophyGold:   '#FFD700',
+
+  regionEurope:     '#3F51B5',
+  regionAsia:       '#F44336',
+  regionAfrica:     '#FF9800',
+  regionNAmerica:   '#4CAF50',
+  regionSAmerica:   '#009688',
+  regionOceania:    '#00BCD4',
+  regionMiddleEast: '#9C27B0',
+};
